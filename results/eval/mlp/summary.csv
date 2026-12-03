@@ -1,0 +1,2 @@
+setting,n,frac_valid,frac_unique,nearest_identity_median,mean_plddt
+mlp,1000.0,1.0,0.999,0.24175824175824176,50.79058758544922
