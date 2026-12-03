@@ -101,7 +101,7 @@ def plot_saturation(cfg, path):
     twin.set_ylabel("mean pLDDT")
     lines = ax.get_lines() + twin.get_lines()
     ax.legend(lines, [l.get_label() for l in lines], loc="lower left", fontsize=9)
-    ax.set_title("The cheap metric saturates while the structures collapse")
+    ax.set_title(f"Classifier-free guidance towards {FAMILY} vs. w")
     fig.tight_layout()
     fig.savefig(path, dpi=200)
     plt.close(fig)
